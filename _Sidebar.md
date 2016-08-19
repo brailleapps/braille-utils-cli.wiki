@@ -7,5 +7,6 @@
     * [[split|SplitPef]]
     * [[merge|MergePef]]
     * [[generate|GeneratePef]]
+  * [[Plugins|Plugins]]
   * [[Supported Embossers|SupportedEmbossers]]
   * [[Changes|Changes]]
